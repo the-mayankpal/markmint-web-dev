@@ -1,0 +1,8 @@
+{
+  "name": "MarkMint - Digital Experience Agency",
+  "description": "A high-end, modern digital agency landing page with an integrated AI project consultant powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
